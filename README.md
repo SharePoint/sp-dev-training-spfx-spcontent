@@ -1,47 +1,26 @@
 # Microsoft SharePoint Framework Training Module - Work with SharePoint Content using the SharePoint Framework
 
+> [!IMPORTANT]
+> This repository is archived and no longer maintained.
+> Find the module's resources here instead:
+>
+> - **Code samples:** [mslearn-module-spcontent](https://github.com/pnp/sp-dev-fx-webparts/tree/main/tutorials/mslearn-module-spcontent) in the PnP [sp-dev-fx-webparts](https://github.com/pnp/sp-dev-fx-webparts) repository
+> - **Hands-on exercises:** [Microsoft Learn module](https://learn.microsoft.com/training/modules/sharepoint-spfx-spcontent)
+> - **Slides:** the slide decks remain in this repository
+>
+> See the [version history](#version-history) for details.
+
 This module will introduce you to working with SharePoint content in SharePoint Framework projects. You'll learn about the SharePoint REST API, do CRUD operations with SharePoint data, the local workbench and creating mock data in SharePoint Framework.
-
-> This module is also published as a Microsoft Learn module: [Work with SharePoint Content using the SharePoint Framework](https://learn.microsoft.com/training/modules/sharepoint-spfx-spcontent)
-
-## Lab - Work with SharePoint Content using the SharePoint Framework
-
-The lab for this module is available in multiple units within the associated Microsoft Learn module. Use the following links to jump to the specific unit. Each Microsoft Learn unit represents a different lab exercise & demo in the presentation.
-
-- [Exercise - Retrieve and display list data with the SharePoint REST API](https://learn.microsoft.com/training/modules/sharepoint-spfx-spcontent/3-exercise-get-data)
-
-  In this exercise, you'll create a SharePoint Framework (SPFx) web part that will get and display data from a SharePoint list using the SharePoint REST API.
-
-- [Exercise - Write operations using the SharePoint Framework APIs and SharePoint REST API](https://learn.microsoft.com/training/modules/sharepoint-spfx-spcontent/5-exercise-crud-operations)
-
-  In this exercise, you'll extend the SharePoint Framework project from the previous exercise to add write capabilities using the SharePoint REST API.
-
-- [Exercise - Upload files to SharePoint libraries with the SharePoint REST API](https://learn.microsoft.com/training/modules/sharepoint-spfx-spcontent/7-exercise-upload-file)
-
-  In this exercise, you'll create a new web part that someone can use to select a file to upload to the current site's Documents library.
-
-## Demos
-
-- [Retrieve and display list data with the SharePoint REST API](./Demos/01-spfxhttpclient)
-- [Write operations using the SharePoint Framework APIs and SharePoint REST API](./Demos/02-spcrud)
-- [Upload files to SharePoint libraries with the SharePoint REST API](./Demos/03-uploadfile)
 
 ## Watch the Module - Video
 
 This module has been recorded and is available in the SharePoint Development YouTube channel: [SharePoint Framework Training - Developing with the SharePoint Framework: Working with SharePoint Content](https://www.youtube.com/watch?v=0OiC7AzoCVI&list=PLR9nK3mnD-OV-RPXQ3Lco845qoEy7VJoc)
 
-## Contributors
-
-| Roles                | Author(s)                                                                                                      |
-| -------------------- | -------------------------------------------------------------------------------------------------------------- |
-| Lab Manuals / Slides | Andrew Connell (Microsoft MVP, [Voitanos](//github.com/voitanos)) [@andrewconnell](//github.com/andrewconnell) |
-| QA                   | Rob Windsor (Microsoft MVP) [@rob-windsor](//github.com/rob-windsor)                                           |
-| Sponsor / Support    | Vesa Juvonen (Microsoft) [@VesaJuvonen](//github.com/VesaJuvonen)                                              |
-
 ## Version history
 
 | Version |        Date        |                       Comments                        |
 | ------- | ------------------ | ----------------------------------------------------- |
+| 1.23    | December 9, 2026   | Archived; code samples moved to PnP sp-dev-fx-webparts |
 | 1.22    | May 25, 2026       | FY2026Q4 content refresh; update to SPFx v1.23.0      |
 | 1.21    | December 13, 2024  | FY2025Q2 content refresh; update to SPFx v1.20.0      |
 | 1.20    | June 24, 2024      | FY2024Q4 content refresh; update to SPFx v1.19.0      |
